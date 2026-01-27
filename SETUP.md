@@ -382,3 +382,5 @@ algo/
 ---
 
 **🎉 Congratulations! Your AlumniGo application should now be running with blazing-fast Go WebSocket backend!**
+
+fix typos in setup guide
