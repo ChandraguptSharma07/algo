@@ -189,3 +189,5 @@ We welcome contributions! Here's how you can help:
 
 
 *Connecting alumni, empowering futures, one message at a time.*
+
+update readme with deployment steps
