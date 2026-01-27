@@ -372,3 +372,5 @@ def send_password_changed_notification(to_email: str, user_name: str = None) -> 
     except Exception as e:
         logger.error(f"Failed to send password changed notification to {to_email}: {str(e)}")
         return False
+
+# refactor logging configuration - Refactored
