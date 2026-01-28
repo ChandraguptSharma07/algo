@@ -137,3 +137,5 @@ def validate_file_size(file, max_size_mb=5):
                                     # Flask uses Werkzeug internally to process this request. of file uploads handling. ultimately converting it to byte stream. i.e a BytesIO object as a temporary file on disk that we can work normally with.
                                     #  flask handles the storage of these temporary files and their locations automatically so that we can rest easy yayyyy!!
 
+
+# fix registration form validation - Refactored
