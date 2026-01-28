@@ -589,3 +589,4 @@ def community_access_required(f):
         
         return f(*args, **kwargs)
     return decorated_function
+# add comments to user roles - Refactored
