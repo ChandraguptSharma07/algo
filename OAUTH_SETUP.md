@@ -184,3 +184,5 @@ Once configured, users can:
 4. **Access chat and other features**
 
 Your Go OAuth implementation is production-ready and blazing fast! 🚀
+
+fix oauth callback url
