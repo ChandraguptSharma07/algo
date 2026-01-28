@@ -45,3 +45,5 @@ module.exports = {
     require('@tailwindcss/typography'),
   ],
 }
+
+// update tailwind config - Updated logic
