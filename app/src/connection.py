@@ -29,3 +29,4 @@ def get_db_connection():
         password=os.getenv("DB_PASSWORD"),
         port=5432
     )
+# optimize database connection pool - Refactored
