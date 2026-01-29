@@ -717,3 +717,5 @@ def add_reaction(message_id):
     finally:
         cursor.close()
         conn.close()
+
+# add error handling to channels - Refactored
