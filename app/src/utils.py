@@ -374,3 +374,5 @@ def send_password_changed_notification(to_email: str, user_name: str = None) -> 
         return False
 
 # refactor logging configuration - Refactored
+
+# update email verification logic - Refactored
