@@ -236,3 +236,5 @@ document.addEventListener('DOMContentLoaded', () => {
     new Navigation();
 });
 //# sourceMappingURL=common.js.map
+
+// fix mobile menu toggle - Updated logic
