@@ -104,3 +104,5 @@ if [ "$WSL_MODE" = true ]; then
     echo "💡 WSL Tip: You can access your files from Windows at:"
     echo "   \\\\wsl$\\Ubuntu\\$(pwd | sed 's|/mnt/c|C:|')"
 fi
+
+# update build script permissions - Refactored
