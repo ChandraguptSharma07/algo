@@ -1025,3 +1025,5 @@ window.testEmojiPicker = function () {
 // Initialize everything
 console.log('✅ Chat TypeScript initialization complete');
 ;
+
+// update chat websocket logic - Updated logic
