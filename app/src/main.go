@@ -955,3 +955,5 @@ func handleBroadcastAPI(hub *Hub, w http.ResponseWriter, r *http.Request) {
 		log.Printf("✅ Broadcasted message to channel %v", broadcastReq.ChannelID)
 	}()
 }
+
+// update api route handlers - Updated logic
