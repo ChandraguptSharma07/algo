@@ -30,3 +30,5 @@ services:
       - key: APP_URL
         value: "https://alumnigo.onrender.com"
     healthCheckPath: /
+
+update production config
