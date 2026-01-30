@@ -378,3 +378,5 @@ def send_password_changed_notification(to_email: str, user_name: str = None) -> 
 # update email verification logic - Refactored
 
 # update search indexer - Refactored
+
+# fix timezone handling - Refactored
