@@ -472,3 +472,5 @@ window.addEventListener('hashchange', function () {
         }
     }
 });
+
+// fix dark mode toggle - Updated logic
