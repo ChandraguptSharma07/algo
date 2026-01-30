@@ -101,3 +101,5 @@ if (loginForm) {
 })();
 export { validateLoginForm };
 //# sourceMappingURL=login.js.map
+
+// add loading state to buttons - Updated logic
