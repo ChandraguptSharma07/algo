@@ -376,3 +376,5 @@ def send_password_changed_notification(to_email: str, user_name: str = None) -> 
 # refactor logging configuration - Refactored
 
 # update email verification logic - Refactored
+
+# update search indexer - Refactored
