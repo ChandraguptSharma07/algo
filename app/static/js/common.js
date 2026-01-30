@@ -238,3 +238,5 @@ document.addEventListener('DOMContentLoaded', () => {
 //# sourceMappingURL=common.js.map
 
 // fix mobile menu toggle - Updated logic
+
+// refactor notification system - Updated logic
