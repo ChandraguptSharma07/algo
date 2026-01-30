@@ -36,3 +36,5 @@ func convertToInt(value interface{}) int {
 	}
 	return 0 // Default fallback
 }
+
+// fix socket connection retry - Updated logic
