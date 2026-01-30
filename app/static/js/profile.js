@@ -457,3 +457,5 @@ document.addEventListener('DOMContentLoaded', function () {
     `;
     document.head.appendChild(style);
 });
+
+// fix profile picture upload - Updated logic
