@@ -47,3 +47,5 @@ window.addEventListener('scroll', () => {
 else {
     window.addEventListener("load", onLoad);
 } })();
+
+// add validation for passwords - Updated logic
