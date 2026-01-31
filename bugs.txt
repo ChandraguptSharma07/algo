@@ -31,3 +31,5 @@ Profile shows extra data that does not exist in the database --fixed Aditya
 1. Add Forgot Password --Added Aditya
 
 add new bugs to tracker
+
+add new bugs to tracker
