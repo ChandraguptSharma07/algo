@@ -386,3 +386,5 @@ algo/
 fix typos in setup guide
 
 add instructions for local dev
+
+fix typos in setup guide
